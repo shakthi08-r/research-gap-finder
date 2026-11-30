@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+    color: #202A2A;
+    background-color: #F7F8F8;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  body {
+    margin: 0;
+    background-color: #F7F8F8;
+    color: #202A2A;
+  }
+
+  h1 {
+    font-size: 28px;
+    line-height: 1.25;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: #202A2A;
+  }
+
+  h2 {
+    font-size: 18px;
+    line-height: 1.35;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #202A2A;
+  }
+
+  h3 {
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: #202A2A;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #155E59;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle, formal scrollbars for horizontal matrices */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F8F8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7D0CF;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #929C9B;
+}
+
+/* Formal Academic Report Print Stylesheet */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #202A2A !important;
+    font-size: 11pt !important;
+    line-height: 1.45 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-report {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    background: #FFFFFF !important;
+  }
+
+  .print-break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-page-break {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+  }
+
+  th,
+  td {
+    border: 1px solid #DFE5E4 !important;
+    padding: 6px 8px !important;
+    font-size: 9.5pt !important;
+  }
+
+  a {
+    color: #155E59 !important;
+    text-decoration: none !important;
+  }
+}
